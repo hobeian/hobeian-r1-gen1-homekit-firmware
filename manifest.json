@@ -1,13 +1,13 @@
 {
   "name": "R1 Gen1 HomeKit",
-  "version": "2026-12-21 19:11",
+  "version": "2026-12-21 19:22",
   "builds": [
     {
       "chipFamily": "ESP32-C3",
       "ota": {
-        "path": "https://cdn.jsdelivr.net/gh/hobeian/hobeian-r1-gen1-homekit-firmware@de79490ec8fb16516bb637283f5ebda6dbbe9100/firmware.bin",
-        "md5": "48d38edabf39f338ab820d9ab466bb54",
-        "summary": "Build 2026-12-21 19:11:49 +0800 | ESPHome 2026.6.5 | 1761280 bytes"
+        "path": "https://cdn.jsdelivr.net/gh/hobeian/hobeian-r1-gen1-homekit-firmware@191ec437ee3ec0bcbc8e35d73314eae2a9f5d36f/firmware.bin",
+        "md5": "b5d01a3288b2a2bb1225756527154653",
+        "summary": "Build 2026-12-21 19:22:38 +0800 | ESPHome 2026.6.5 | 1761344 bytes"
       }
     }
   ]
