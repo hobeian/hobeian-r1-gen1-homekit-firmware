@@ -5,7 +5,7 @@
     {
       "chipFamily": "ESP32-C3",
       "ota": {
-        "path": "https://cdn.jsdelivr.net/gh/hobeian/hobeian-r1-gen1-homekit-firmware@main/firmware.bin",
+        "path": "https://cdn.jsdelivr.net/gh/hobeian/hobeian-r1-gen1-homekit-firmware@c9e01a82a60f311288b2e22b4ceb593bfbbb526d/firmware.bin",
         "md5": "74166b455f7e946b763576e849275965",
         "summary": "Build 2026-12-21 13:16:01 +0800 | ESPHome 2026.6.5 | 1756448 bytes"
       }
