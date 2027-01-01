@@ -1,13 +1,20 @@
 {
   "name": "R1 Gen1 HomeKit",
-  "version": "2026-12-29 19:06",
+  "version": "2027-01-01 10:49",
+  "model": "Hobeian R1 Gen1",
+  "channel": "web",
+  "project": "radar_matter",
   "builds": [
     {
       "chipFamily": "ESP32-C3",
       "ota": {
-        "path": "https://cdn.jsdelivr.net/gh/hobeian/hobeian-r1-gen1-homekit-firmware@db0ec3055e770d334130eecf0431cd76077f2da0/firmware.bin",
-        "md5": "6476ab0e414516601cda919f4c317fdf",
-        "summary": "Build 2026-12-29 19:06:01 +0800 | ESPHome 2026.6.5 | 1832896 bytes"
+        "path": "https://cdn.jsdelivr.net/gh/hobeian/hobeian-r1-gen1-homekit-firmware@main/firmware.bin",
+        "size": 1637488,
+        "sha256": "5c3cece1dd676261932b85ca800726a19cdb8afba44b3132cf4164ea00f21149",
+        "crc32": "844b247e",
+        "md5": "d05154bb686016c57707c41d381a8f35",
+        "summary": "Hobeian R1 Gen1 Web UI | 2027-01-01 10:49 | 1637488 bytes",
+        "encoding": "xor32-v1"
       }
     }
   ]
